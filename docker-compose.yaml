@@ -5,8 +5,9 @@ services:
     ports:
       - "${BACK_PORT}:2079"    # 必要に応じて追加
     volumes:
-      - ./config.yaml:/app/config.yaml
-      - ./liveguard.db:/app/liveguard.db   # SQLite DB ファイル（あれば）
+      - ./config.yaml:/liveguard/config.yaml
+      - ./data:/liveguard/data
+      - ./liveguard.db:/liveguard/liveguard.db   # SQLite DB ファイル（あれば）
 
   front:
     image: zuoyoufengyuan/liveguard-front:latest
