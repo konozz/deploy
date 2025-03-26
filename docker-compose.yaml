@@ -7,8 +7,14 @@ services:
       - "${BACK_PORT}:2079"    # 必要に応じて追加
     volumes:
       - ./config.yaml:/liveguard/config.yaml
+      - ./roomId.json:/liveguard/roomId.json
       - ./data:/liveguard/data
       - ./liveguard.db:/liveguard/liveguard.db   # SQLite DB ファイル（あれば）
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
 
   front:
     image: zuoyoufengyuan/liveguard-front:latest
