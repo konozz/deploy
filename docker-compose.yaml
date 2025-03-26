@@ -10,6 +10,7 @@ services:
       - ./roomId.json:/liveguard/roomId.json
       - ./data:/liveguard/data
       - ./liveguard.db:/liveguard/liveguard.db   # SQLite DB ファイル（あれば）
+      - ~/.cache/whisper:/root/.cache/whisper
     deploy:
       resources:
         reservations:
