@@ -1,7 +1,8 @@
-# 不建议更改，data_dir是容器内的路径
 app:
   back_port: 2079
+  # 不建议更改，data_dir是容器内的路径
   data_dir: data
+  whisper_model: large-v3
 
 # 口袋48相关配置
 pocket:

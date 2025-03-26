@@ -1,6 +1,7 @@
 services:
   back:
     image: zuoyoufengyuan/liveguard-back:latest
+    runtime: nvidia
     restart: unless-stopped
     ports:
       - "${BACK_PORT}:2079"    # 必要に応じて追加
