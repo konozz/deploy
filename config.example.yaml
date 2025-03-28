@@ -2,7 +2,10 @@ app:
   back_port: 2079
   # 不建议更改，data_dir是容器内的路径
   data_dir: data
-  whisper_model: large-v3
+  whisper_options:
+    model: large-v2
+    language: zh
+    hallucination_silence_threshold: 2
 
 # 口袋48相关配置
 pocket:
