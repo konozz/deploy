@@ -2,6 +2,8 @@ app:
   back_port: 2079
   # 不建议更改，data_dir是容器内的路径
   data_dir: data
+  ollama_url: http://127.0.0.1:11434
+  ollama_model: gemma3:12b
   whisper_options:
     model: large-v2
     language: zh
